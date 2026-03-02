@@ -13,18 +13,15 @@ Built using an **Agentic AI Architecture** with specialized agents for ingestion
 - Assisted in backend development using **FastAPI**, integrating AI agents through API communication.
 - Collaborated on **system architecture design**, technical decision-making, and real-time problem solving during hackathon development.
 
-## 🧠 System Architecture
+## System Architecture
 <img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/86618db3-bfcc-4d54-8f3f-42f603561a90" />
 
+**Project Demo Video:**  
+👉 [Watch Demo](https://youtu.be/2bddln04Dyw?si=5XBuALlM3jPi8G2P)
 
-📺 **Project Demo Video:**  
-👉 [Watch Demo](ADD_VIDEO_LINK_HERE)
+**Hackathon Winning Moments**
+<img width="600" height="400" alt="image (1)" src="https://github.com/user-attachments/assets/f23c87e1-5a94-4918-a3f1-80b0f883419e" />
 
-📸 **Hackathon Winning Moments**
-
-| Mumbai Hacks 2025 | Quasar 4.0 |
-|-------------------|------------|
-| ![](./assets/win1.jpg) | ![](./assets/win2.jpg) |
 
 ---
 
