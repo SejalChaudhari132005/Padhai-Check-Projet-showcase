@@ -16,61 +16,10 @@ Built using an **Agentic AI Architecture** with specialized agents for ingestion
 ## System Architecture
 <img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/86618db3-bfcc-4d54-8f3f-42f603561a90" />
 
-**Project Demo Video:**  
+## Project Demo Video:
 👉 [Watch Demo](https://youtu.be/2bddln04Dyw?si=5XBuALlM3jPi8G2P)
 
-**Hackathon Winning Moments**
+## Winning Moment
 <img width="600" height="400" alt="image (1)" src="https://github.com/user-attachments/assets/f23c87e1-5a94-4918-a3f1-80b0f883419e" />
 
-
----
-
-## ⚙️ Tech Stack
-
-### Frontend
-- React 18
-- TypeScript
-- Vite
-- Tailwind CSS
-- Radix UI
-
-### Backend
-- Python 3.11+
-- FastAPI
-- Uvicorn
-- Pydantic
-
-### AI / LLM
-- Google Gemini 2.5 Flash
-- Multi-Agent AI System
-
-### File Processing
-- Tesseract OCR
-- PyPDF2
-- Pillow
-
----
-
-## 🤖 Agentic AI Architecture
-
-Instead of a single AI model, the system uses **7 specialized agents**:
-
-| Agent | Responsibility |
-|------|---------------|
-| Wellbeing Agent | Detects student stress |
-| Ingestion Agent | Cleans & prepares data |
-| Claim Agent | Extracts factual claims |
-| FactCheck Agent | Verifies information |
-| Explainability Agent | Generates explanations |
-| Trend Agent | Detects misinformation trends |
-| Summarization Agent | Creates Hinglish output |
-
-### Core Pattern
-- Singleton Orchestrator
-- Lazy Agent Loading
-- Chain of Responsibility
-- Shared LLM Client
-
----
-
-## 🔄 Processing Pipeline
+>Special thanks to all teammates for their collaboration.
