@@ -14,7 +14,7 @@ Built using an **Agentic AI Architecture** with specialized agents for ingestion
 - Collaborated on **system architecture design**, technical decision-making, and real-time problem solving during hackathon development.
 
 ## System Architecture
-<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/86618db3-bfcc-4d54-8f3f-42f603561a90" />
+<img width="750" height="900" alt="image" src="https://github.com/user-attachments/assets/86618db3-bfcc-4d54-8f3f-42f603561a90" />
 
 ## Project Demo Video:
 👉 [Watch Demo](https://youtu.be/2bddln04Dyw?si=5XBuALlM3jPi8G2P)
